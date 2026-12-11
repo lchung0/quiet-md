@@ -1,0 +1,24 @@
+vendor/PATCHES.md
+  s_2693e8560697a7::t_5934215232052e 149
+vendor/zed/crates/gpui_macos/src/window.rs
+  s_2693e8560697a7::t_b3aacbafaaf634 2773
+vendor/zed/patches/0117-move-cursor.patch
+  s_2693e8560697a7::t_2aeda00291f5e9 41,44,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4e2537e7dcba10f19e36083059d11f65d885a0df",
+  "prompts": {},
+  "logical_commit_id": "4e2537e7dcba10f19e36083059d11f65d885a0df",
+  "sessions": {
+    "s_2693e8560697a7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2645c-86cc-7090-b61f-c496bab33159",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "zhongli <zhongli@bigo.sg>"
+    }
+  }
+}
